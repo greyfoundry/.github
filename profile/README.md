@@ -2,11 +2,19 @@
 
 Open-source systems, infrastructure, and developer tooling built for reliability, scale, and real-world use.
 
-## Current project
+## Projects
 
-### [Elah](https://github.com/greyfoundry/elah)
+### [URSA](https://github.com/greyfoundry/ursa-android) · released
 
-Elah is an early-stage distributed orchestration and ownership layer for Minecraft worlds. Its current 0.0.3 Observer milestone provides deterministic, read-only inspection of offline Minecraft Java Anvil worlds. It is not yet a playable distributed cluster.
+A native Android client for [Uptime Kuma](https://github.com/louislam/uptime-kuma). Live monitor status, heartbeat history, multi-server support, a Wear OS companion, and push notifications through [UnifiedPush](https://unifiedpush.org) with no Firebase and no relay. Signed builds ship on [GitHub Releases](https://github.com/greyfoundry/ursa-android/releases/latest) and [F-Droid](https://f-droid.org/packages/dev.astoris.ursa/).
+
+### [Diszig](https://github.com/greyfoundry/diszig) · pre-release
+
+A native Discord SDK for Zig: REST, Gateway, typed events, builders, signed interactions, and sharding, with explicit Zig ownership and no Node.js runtime. Currently `0.1.0-beta.1` with no production support commitment. [Documentation](https://docs.greyfoundry.dev/diszig).
+
+### [Zigil](https://github.com/greyfoundry/zigil) · planning
+
+Native runtime validation and data contracts for Zig, with explicit ownership, compile-time constraints, and structured errors. The repository is in early setup.
 
 ## How we work
 
